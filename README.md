@@ -1,3 +1,3 @@
 # ytc
 
-ytc is a minimal desktop app to watch YouTube videos.
+ytc is a minimal desktop app for searching and watching YouTube videos.
